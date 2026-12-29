@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "coated-fabric",
+  "title": "Coated fabric",
+  "description": "Wipe-clean coated nylon and vinyl for Blender and Cycles, as used on mattresses, mats and seats.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/coated-fabric",
+  "tags": [
+    "fabric",
+    "furniture",
+    "mattress",
+    "modern",
+    "nylon",
+    "vinyl"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  }
+}
