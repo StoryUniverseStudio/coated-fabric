@@ -20,6 +20,7 @@ This repository has materials only, with no models.
 |---|---|
 | **Blue**, **Navy**, **Grey**, **Green** and **Burgundy coated nylon** | Mattress covers, gym mats and bags. A fine weave shows through |
 | **Navy**, **Black**, **Red**, **Green** and **Grey pack cloth** | Backpacks and luggage. A coarser, duller weave, coated on the inside |
+| **Grey lining**, **Black lining** | The smooth inside of a bag |
 | **Blue vinyl**, **Black vinyl** | Seats and padding, with a leather-like grain |
 
 2. Your model needs a UV map called `UVMap`, where 1 unit is 1 metre.
@@ -73,6 +74,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.2.0:** added two linings for bags. The other materials are the same
 - **1.1.0:** added five colours of pack cloth, for bags. The other materials are the same
 - **1.0.1:** the script has moved to [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring). The materials are the same
 - **1.0.0:** first version

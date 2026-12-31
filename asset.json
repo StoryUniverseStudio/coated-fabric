@@ -4,7 +4,7 @@
   "name": "coated-fabric",
   "title": "Coated fabric",
   "description": "Coated nylon and vinyl for Blender and Cycles, as used on mattresses, mats, seats and backpacks.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/coated-fabric",
@@ -13,6 +13,7 @@
   "blender": {"tested": "5.3"},
   "interface": {
     "offers": [
+      {"name": "Black lining", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Black pack cloth", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Black vinyl", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Blue coated nylon", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
@@ -26,6 +27,7 @@
       {"name": "Green coated nylon", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Green pack cloth", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Grey coated nylon", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Grey lining", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Grey pack cloth", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Navy coated nylon", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Navy pack cloth", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
