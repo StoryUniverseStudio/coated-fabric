@@ -1,23 +1,30 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "coated-fabric",
   "title": "Coated fabric",
   "description": "Wipe-clean coated nylon and vinyl for Blender and Cycles, as used on mattresses, mats and seats.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/coated-fabric",
-  "tags": [
-    "fabric",
-    "furniture",
-    "mattress",
-    "modern",
-    "nylon",
-    "vinyl"
-  ],
+  "tags": ["fabric", "furniture", "mattress", "modern", "nylon", "vinyl"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {"name": "Black vinyl", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Blue coated nylon", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Blue vinyl", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {
+        "name": "Burgundy coated nylon",
+        "kind": "material",
+        "file": "Coated fabric.blend",
+        "attributes": ["cavity", "damp", "grime", "wear"]
+      },
+      {"name": "Green coated nylon", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Grey coated nylon", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Navy coated nylon", "kind": "material", "file": "Coated fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]}
+    ]
   }
 }
