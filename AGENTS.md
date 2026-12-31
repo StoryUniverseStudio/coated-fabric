@@ -10,13 +10,13 @@ Wipe-clean coated nylon and vinyl for Blender and Cycles, as used on mattresses,
 import bpy
 
 with bpy.data.libraries.load("Coated fabric.blend", link=True, relative=False) as (src, dst):
-    dst.materials = ['Blue coated nylon', 'Navy coated nylon', 'Grey coated nylon', 'Green coated nylon', 'Burgundy coated nylon', 'Blue vinyl', 'Black vinyl']
+    dst.materials = ['Blue coated nylon', 'Navy coated nylon', 'Grey coated nylon', 'Green coated nylon', 'Burgundy coated nylon', 'Blue vinyl', 'Black vinyl', 'Navy pack cloth', 'Black pack cloth', 'Red pack cloth', 'Green pack cloth', 'Grey pack cloth']
 material = dst.materials[0]
 ```
 
 ## What to rely on
 
-- **Materials:** **Blue coated nylon**, **Navy coated nylon**, **Grey coated nylon**, **Green coated nylon**, **Burgundy coated nylon**, **Blue vinyl**, **Black vinyl**.
+- **Materials:** **Blue coated nylon**, **Navy coated nylon**, **Grey coated nylon**, **Green coated nylon**, **Burgundy coated nylon**, **Blue vinyl**, **Black vinyl**, **Navy pack cloth**, **Black pack cloth**, **Red pack cloth**, **Green pack cloth**, **Grey pack cloth**.
 - **UVs:** `UVMap`, where 1 unit is 1 metre.
 - **Optional point attributes, 0 to 1:** `wear`, `cavity`, `grime`, `damp`.
 - **Each object gets its own marks,** from Object Info's Random value. Objects that must match have to be joined.

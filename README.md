@@ -1,6 +1,6 @@
 # Coated fabric
 
-Wipe-clean coated nylon and vinyl for Blender and Cycles, as used on mattresses, mats and seats.
+Coated nylon and vinyl for Blender and Cycles, as used on mattresses, mats, seats and backpacks.
 
 This repository has materials only, with no models.
 
@@ -19,6 +19,7 @@ This repository has materials only, with no models.
 | Material | For |
 |---|---|
 | **Blue**, **Navy**, **Grey**, **Green** and **Burgundy coated nylon** | Mattress covers, gym mats and bags. A fine weave shows through |
+| **Navy**, **Black**, **Red**, **Green** and **Grey pack cloth** | Backpacks and luggage. A coarser, duller weave, coated on the inside |
 | **Blue vinyl**, **Black vinyl** | Seats and padding, with a leather-like grain |
 
 2. Your model needs a UV map called `UVMap`, where 1 unit is 1 metre.
@@ -26,6 +27,8 @@ This repository has materials only, with no models.
 Each object gets different stains and scuffs.
 
 ![Close-up of green coated nylon, with the weave showing](images/close-up.jpg)
+
+![Five straps in navy, black, red, green and grey pack cloth](images/pack-cloth.jpg)
 
 ### Optional: wear and dirt
 
@@ -55,7 +58,7 @@ Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and other details
 
 None. Nothing here uses any image files.
 
-The pads in the pictures are [Mattress](https://github.com/StoryUniverseStudio/mattress), made small.
+The pads in the pictures are [Mattress](https://github.com/StoryUniverseStudio/mattress), made small. The straps are [Padded strap](https://github.com/StoryUniverseStudio/padded-strap), with edges in [Nylon webbing](https://github.com/StoryUniverseStudio/nylon-webbing).
 
 ## Made with AI assistance
 
@@ -70,5 +73,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** added five colours of pack cloth, for bags. The other materials are the same
 - **1.0.1:** the script has moved to [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring). The materials are the same
 - **1.0.0:** first version
